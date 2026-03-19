@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+desktop.ini
+
+# Large data files (optional - remove this line if you want data uploaded)
+# data/QVI_data.csv
